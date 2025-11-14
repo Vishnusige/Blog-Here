@@ -88,9 +88,3 @@ Contributions are welcome! If you'd like to improve this project, please follow 
 3. Commit your changes (`git commit -m 'Add a new feature'`).
 4. Push to the branch (`git push origin feature-branch`).
 5. Open a pull request.
-
-### Contact
-
-For any questions or feedback, please reach out to:
-
--Nalli Yeshwanth - [yeshwanthnalli8@gmail.com](mailto:yeshwanthnalli8@gmail.com)
